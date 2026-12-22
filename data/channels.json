@@ -365,8 +365,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
+    "classificationConfidence": 0.9509469696969697,
+    "classificationSource": "SCHEDULE_HISTORY"
   },
   {
     "category": "movies",
@@ -402,7 +402,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9477685950413223,
+    "classificationConfidence": 0.9477981651376146,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -476,7 +476,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9602057613168724,
+    "classificationConfidence": 0.9609756097560975,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -513,7 +513,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9494782608695652,
+    "classificationConfidence": 0.9491089108910891,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -587,7 +587,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9432941176470588,
+    "classificationConfidence": 0.9501556420233463,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -682,8 +682,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
+    "classificationConfidence": 0.9494370860927153,
+    "classificationSource": "SCHEDULE_HISTORY"
   },
   {
     "category": "kids",
@@ -1054,7 +1054,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.978433734939759,
+    "classificationConfidence": 0.9782894736842105,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -1170,7 +1170,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9769047619047619,
+    "classificationConfidence": 0.9747297297297297,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -2530,9 +2530,9 @@
     "source_channel_id": "sada_drama",
     "is_paid": false,
     "is_encrypted": false,
-    "primaryContentType": "other",
-    "classificationConfidence": 0.9420833333333333,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "primaryContentType": "series",
+    "classificationConfidence": 0.94,
+    "classificationSource": "CHANNEL_METADATA"
   },
   {
     "category": "movies",
@@ -3828,8 +3828,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
+    "classificationConfidence": 0.9420668693009118,
+    "classificationSource": "SCHEDULE_HISTORY"
   },
   {
     "category": "movies",
@@ -3857,8 +3857,8 @@
     "is_paid": true,
     "is_encrypted": false,
     "primaryContentType": "movie",
-    "classificationConfidence": 0.98,
-    "classificationSource": "CHANNEL_PROFILE_CONSENSUS"
+    "classificationConfidence": 0.95,
+    "classificationSource": "CHANNEL_METADATA"
   },
   {
     "category": "action",
@@ -3885,9 +3885,9 @@
     "source_channel_id": "star_action",
     "is_paid": true,
     "is_encrypted": false,
-    "primaryContentType": "movie",
-    "classificationConfidence": 0.9504545454545454,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "primaryContentType": "other",
+    "classificationConfidence": 0.5,
+    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "series",
@@ -4231,7 +4231,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9792777777777778,
+    "classificationConfidence": 0.9792737430167597,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4305,7 +4305,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9795478260869566,
+    "classificationConfidence": 0.9795438596491228,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4379,7 +4379,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9633778625954198,
+    "classificationConfidence": 0.9609695817490495,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4416,7 +4416,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9761,
+    "classificationConfidence": 0.9757654723127036,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4801,7 +4801,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.978429003021148,
+    "classificationConfidence": 0.9784477611940299,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5230,9 +5230,9 @@
     "source_channel_id": "1259",
     "is_paid": false,
     "is_encrypted": false,
-    "primaryContentType": "series",
-    "classificationConfidence": 0.9458394160583942,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "primaryContentType": "other",
+    "classificationConfidence": 0.5,
+    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "general",
@@ -5361,7 +5361,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9772785829307569,
+    "classificationConfidence": 0.9781159420289856,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5471,7 +5471,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9730201342281879,
+    "classificationConfidence": 0.9720677966101695,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5743,7 +5743,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.97920245398773,
+    "classificationConfidence": 0.9792073170731708,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5791,7 +5791,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9780023640661939,
+    "classificationConfidence": 0.9777006802721089,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5983,7 +5983,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.98,
+    "classificationConfidence": 0.9758362989323843,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6255,7 +6255,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "movie",
-    "classificationConfidence": 0.9453333333333334,
+    "classificationConfidence": 0.9572499999999999,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6287,7 +6287,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9775700934579439,
+    "classificationConfidence": 0.9781067961165049,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6591,7 +6591,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9770200573065903,
+    "classificationConfidence": 0.9770538243626062,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6607,8 +6607,8 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9467441860465116,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "classificationConfidence": 0.5,
+    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "id": 10301,
