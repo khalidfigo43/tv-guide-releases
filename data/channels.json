@@ -365,8 +365,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.962156862745098,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "classificationConfidence": 0.5,
+    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "movies",
@@ -402,7 +402,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9505154639175257,
+    "classificationConfidence": 0.9497837837837838,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -439,8 +439,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "series",
-    "classificationConfidence": 0.94,
-    "classificationSource": "CHANNEL_METADATA"
+    "classificationConfidence": 0.98,
+    "classificationSource": "CHANNEL_PROFILE_CONSENSUS"
   },
   {
     "category": "action",
@@ -476,7 +476,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.965792349726776,
+    "classificationConfidence": 0.9599449035812672,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -513,7 +513,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9520430107526882,
+    "classificationConfidence": 0.9441379310344827,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -550,8 +550,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "series",
-    "classificationConfidence": 0.94,
-    "classificationSource": "CHANNEL_METADATA"
+    "classificationConfidence": 0.98,
+    "classificationSource": "CHANNEL_PROFILE_CONSENSUS"
   },
   {
     "category": "general",
@@ -587,8 +587,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9544444444444444,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "classificationConfidence": 0.5,
+    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "general",
@@ -644,9 +644,9 @@
     "source_channel_id": "mbc_bollywood",
     "is_paid": false,
     "is_encrypted": false,
-    "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
+    "primaryContentType": "series",
+    "classificationConfidence": 0.9417316017316018,
+    "classificationSource": "SCHEDULE_HISTORY"
   },
   {
     "category": "general",
@@ -682,8 +682,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9587272727272727,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "classificationConfidence": 0.5,
+    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "kids",
@@ -996,7 +996,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.98,
+    "classificationConfidence": 0.9761194029850746,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -1054,7 +1054,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9770114942528736,
+    "classificationConfidence": 0.9768674698795181,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -1170,7 +1170,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9753012048192771,
+    "classificationConfidence": 0.9783116883116882,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -3828,8 +3828,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9477181208053691,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "classificationConfidence": 0.5,
+    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "movies",
@@ -4231,7 +4231,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9792797783933518,
+    "classificationConfidence": 0.979328165374677,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4305,7 +4305,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.979543057996485,
+    "classificationConfidence": 0.9795806451612903,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4379,7 +4379,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9627651515151515,
+    "classificationConfidence": 0.9639222614840989,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4416,7 +4416,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9758199356913183,
+    "classificationConfidence": 0.9761876832844575,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4801,7 +4801,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9792797783933518,
+    "classificationConfidence": 0.9788662790697674,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5361,7 +5361,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9783034257748776,
+    "classificationConfidence": 0.9783673469387755,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5439,8 +5439,8 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "series",
-    "classificationConfidence": 0.94,
-    "classificationSource": "CHANNEL_METADATA"
+    "classificationConfidence": 0.98,
+    "classificationSource": "CHANNEL_PROFILE_CONSENSUS"
   },
   {
     "category": "general",
@@ -5471,7 +5471,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9729251700680273,
+    "classificationConfidence": 0.971875,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5494,22 +5494,6 @@
     "category": "general",
     "elcinema_id": null,
     "frequency": "11555 V (Nilesat 7°W)",
-    "id": 175,
-    "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSN-TV-MEZZE.png",
-    "name_ar": "OSNtv Mezze",
-    "name_en": "OSNtv Mezze",
-    "osn_guid": "4501",
-    "quality": "HD",
-    "is_paid": true,
-    "is_encrypted": true,
-    "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
-  },
-  {
-    "category": "general",
-    "elcinema_id": null,
-    "frequency": "11555 V (Nilesat 7°W)",
     "id": 176,
     "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/Fatafeat_ATV.png",
     "name_ar": "Fatafeat",
@@ -5521,22 +5505,6 @@
     "primaryContentType": "other",
     "classificationConfidence": 0.98,
     "classificationSource": "SCHEDULE_HISTORY"
-  },
-  {
-    "category": "general",
-    "elcinema_id": null,
-    "frequency": "11555 V (Nilesat 7°W)",
-    "id": 177,
-    "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSNtv-iQIYI_ATV.png",
-    "name_ar": "OSNtv iQIYI",
-    "name_en": "OSNtv iQIYI",
-    "osn_guid": "221",
-    "quality": "HD",
-    "is_paid": true,
-    "is_encrypted": true,
-    "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "general",
@@ -5743,7 +5711,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9791975308641975,
+    "classificationConfidence": 0.9792528735632183,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5791,7 +5759,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.978577441077441,
+    "classificationConfidence": 0.9788991531947652,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5985,22 +5953,6 @@
     "primaryContentType": "other",
     "classificationConfidence": 0.98,
     "classificationSource": "SCHEDULE_HISTORY"
-  },
-  {
-    "category": "general",
-    "elcinema_id": null,
-    "frequency": "11555 V (Nilesat 7°W)",
-    "id": 220,
-    "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSNTV-DOCUMENTARY_ATV.png",
-    "name_ar": "OSNtv Documentary",
-    "name_en": "OSNtv Documentary",
-    "osn_guid": "314",
-    "quality": "HD",
-    "is_paid": true,
-    "is_encrypted": true,
-    "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "general",
@@ -6255,7 +6207,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "movie",
-    "classificationConfidence": 0.9461344537815126,
+    "classificationConfidence": 0.9491187739463601,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6271,8 +6223,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9419512195121951,
-    "classificationSource": "SCHEDULE_HISTORY"
+    "classificationConfidence": 0.5,
+    "classificationSource": "DEFAULT_FALLBACK"
   },
   {
     "category": "general",
@@ -6287,7 +6239,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9786802030456853,
+    "classificationConfidence": 0.9786734693877551,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6350,8 +6302,8 @@
     "quality": "HD",
     "is_paid": false,
     "is_encrypted": false,
-    "primaryContentType": "other",
-    "classificationConfidence": 0.9555639097744361,
+    "primaryContentType": "movie",
+    "classificationConfidence": 0.95,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6534,38 +6486,6 @@
     "category": "general",
     "elcinema_id": null,
     "frequency": "11555 V (Nilesat 7°W)",
-    "id": 261,
-    "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSNTV-DOCUMENTARY_ATV.png",
-    "name_ar": "OSNtv Documentary",
-    "name_en": "OSNtv Documentary",
-    "osn_guid": "314",
-    "quality": "HD",
-    "is_paid": true,
-    "is_encrypted": true,
-    "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
-  },
-  {
-    "category": "general",
-    "elcinema_id": null,
-    "frequency": "11555 V (Nilesat 7°W)",
-    "id": 261,
-    "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSNtv-Pop-Up_ATV.png",
-    "name_ar": "OSNtv Pop Up",
-    "name_en": "OSNtv Pop Up",
-    "osn_guid": "5672",
-    "quality": "HD",
-    "is_paid": true,
-    "is_encrypted": true,
-    "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
-  },
-  {
-    "category": "general",
-    "elcinema_id": null,
-    "frequency": "11555 V (Nilesat 7°W)",
     "id": 262,
     "logo_url": "https://images.tv.osn.com/colossus/images/channel_logos/v4/OSN-TV-MEZZE.png",
     "name_ar": "OSNtv Mezze",
@@ -6591,7 +6511,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.977111111111111,
+    "classificationConfidence": 0.9773401534526854,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
