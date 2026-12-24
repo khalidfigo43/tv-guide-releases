@@ -365,7 +365,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9509469696969697,
+    "classificationConfidence": 0.962156862745098,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -402,7 +402,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9477981651376146,
+    "classificationConfidence": 0.9505154639175257,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -476,7 +476,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9609756097560975,
+    "classificationConfidence": 0.965792349726776,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -513,7 +513,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9491089108910891,
+    "classificationConfidence": 0.9520430107526882,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -587,7 +587,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9501556420233463,
+    "classificationConfidence": 0.9544444444444444,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -682,7 +682,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9494370860927153,
+    "classificationConfidence": 0.9587272727272727,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -1054,7 +1054,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9782894736842105,
+    "classificationConfidence": 0.9770114942528736,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -1170,7 +1170,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9747297297297297,
+    "classificationConfidence": 0.9753012048192771,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -3828,7 +3828,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9420668693009118,
+    "classificationConfidence": 0.9477181208053691,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4231,7 +4231,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9792737430167597,
+    "classificationConfidence": 0.9792797783933518,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4305,7 +4305,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9795438596491228,
+    "classificationConfidence": 0.979543057996485,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4379,7 +4379,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9609695817490495,
+    "classificationConfidence": 0.9627651515151515,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4416,7 +4416,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9757654723127036,
+    "classificationConfidence": 0.9758199356913183,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -4801,7 +4801,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9784477611940299,
+    "classificationConfidence": 0.9792797783933518,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5361,7 +5361,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9781159420289856,
+    "classificationConfidence": 0.9783034257748776,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5439,8 +5439,8 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "series",
-    "classificationConfidence": 0.98,
-    "classificationSource": "CHANNEL_PROFILE_CONSENSUS"
+    "classificationConfidence": 0.94,
+    "classificationSource": "CHANNEL_METADATA"
   },
   {
     "category": "general",
@@ -5471,7 +5471,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9720677966101695,
+    "classificationConfidence": 0.9729251700680273,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5743,7 +5743,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9792073170731708,
+    "classificationConfidence": 0.9791975308641975,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5791,7 +5791,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9777006802721089,
+    "classificationConfidence": 0.978577441077441,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -5983,7 +5983,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9758362989323843,
+    "classificationConfidence": 0.98,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6255,7 +6255,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "movie",
-    "classificationConfidence": 0.9572499999999999,
+    "classificationConfidence": 0.9461344537815126,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6271,8 +6271,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
+    "classificationConfidence": 0.9419512195121951,
+    "classificationSource": "SCHEDULE_HISTORY"
   },
   {
     "category": "general",
@@ -6287,7 +6287,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9781067961165049,
+    "classificationConfidence": 0.9786802030456853,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -6351,8 +6351,8 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.5,
-    "classificationSource": "DEFAULT_FALLBACK"
+    "classificationConfidence": 0.9555639097744361,
+    "classificationSource": "SCHEDULE_HISTORY"
   },
   {
     "category": "general",
@@ -6591,7 +6591,7 @@
     "is_paid": true,
     "is_encrypted": true,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9770538243626062,
+    "classificationConfidence": 0.977111111111111,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
