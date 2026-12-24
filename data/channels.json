@@ -402,7 +402,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9479220779220779,
+    "classificationConfidence": 0.9529870129870129,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -476,7 +476,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.958688524590164,
+    "classificationConfidence": 0.9578156996587031,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -513,7 +513,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9437414965986395,
+    "classificationConfidence": 0.944625850340136,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -996,7 +996,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9745070422535211,
+    "classificationConfidence": 0.9745833333333334,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
