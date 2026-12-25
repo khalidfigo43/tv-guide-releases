@@ -996,7 +996,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9745833333333334,
+    "classificationConfidence": 0.9746575342465753,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
@@ -1054,7 +1054,7 @@
     "is_paid": false,
     "is_encrypted": false,
     "primaryContentType": "other",
-    "classificationConfidence": 0.9761194029850746,
+    "classificationConfidence": 0.976231884057971,
     "classificationSource": "SCHEDULE_HISTORY"
   },
   {
